@@ -80,4 +80,9 @@ async def build_project():
   finally:
     os.chdir(original_cwd)
     
+    
+if __name__ == "__main__":
+  import uvicorn
+  
+  uvicorn.run("main:app", port=8000, log_level="info")
 
