@@ -45,7 +45,7 @@ GitlabHeader = Annotated[str, Depends(decode_gitlab_header)]
   '/build',
   status_code=status.HTTP_200_OK
 )
-async def build_project():
+async def build_project(_: GitlabHeader):
   try:
     
     original_cwd = os.getcwd()
